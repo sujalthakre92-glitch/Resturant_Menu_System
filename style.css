@@ -1,0 +1,261 @@
+
+/* GENERAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    min-height: 100vh;
+    position: relative;
+    background-image: url("https://assets.cntraveller.in/photos/62833755b4ee3e5281042f29/master/w_1600%2Cc_limit/Koishii%2520at%2520The%2520Penthouse%2C%2520Level%252037%2C%2520St.%2520Regis%2C%2520Mumbai%2520(3).jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* DARK OVERLAY */
+.background-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.72);
+    z-index: -1;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 25px 15px;
+    background: rgba(0, 0, 0, 0.65);
+    border-bottom: 2px solid #d6a84f;
+}
+
+.logo {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: white;
+    padding: 5px;
+}
+
+.header-text {
+    text-align: center;
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #f5c76b;
+    letter-spacing: 2px;
+}
+
+.header p {
+    font-size: 14px;
+    color: #eeeeee;
+    margin-top: 5px;
+}
+
+/* MAIN MENU */
+.menu-container {
+    max-width: 1200px;
+    width: 92%;
+    margin: 35px auto;
+}
+
+.menu-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.menu-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    color: #f5c76b;
+    margin-bottom: 8px;
+}
+
+.menu-heading p {
+    color: #eeeeee;
+    font-size: 14px;
+}
+
+/* TWO-COLUMN GRID */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* CATEGORY CARD */
+.menu-category {
+    background: rgba(20, 15, 10, 0.88);
+    padding: 25px;
+    border: 1px solid rgba(245, 199, 107, 0.5);
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+.menu-category h2 {
+    font-family: 'Playfair Display', serif;
+    color: #f5c76b;
+    font-size: 25px;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #d6a84f;
+}
+
+/* DISH LIST */
+.dish-list {
+    list-style: none;
+}
+
+.dish {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.dish:last-child {
+    margin-bottom: 0;
+}
+
+/* DISH IMAGE */
+.dish img {
+    width: 105px;
+    height: 90px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 9px;
+    transition: transform 0.3s ease;
+}
+
+.dish img:hover {
+    transform: scale(1.08);
+}
+
+/* DISH DETAILS */
+.dish-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.dish-title {
+    display: flex;
+    align-items: baseline;
+    gap: 7px;
+}
+
+.dish-title h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+/* DOTTED LEADER */
+.dots {
+    flex: 1;
+    min-width: 10px;
+    border-bottom: 2px dotted #d6a84f;
+    position: relative;
+    top: -4px;
+}
+
+.price {
+    color: #f5c76b;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.dish-info p {
+    color: #d6d0c8;
+    font-size: 11px;
+    line-height: 1.6;
+    margin-top: 6px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.75);
+    color: #dddddd;
+    font-size: 13px;
+    margin-top: 40px;
+    border-top: 1px solid rgba(245, 199, 107, 0.5);
+}
+
+/* TABLET */
+@media (max-width: 850px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-container {
+        width: 90%;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 500px) {
+    body {
+        background-attachment: scroll;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 20px 10px;
+    }
+
+    .logo {
+        width: 75px;
+        height: 75px;
+    }
+
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .menu-heading h2 {
+        font-size: 30px;
+    }
+
+    .menu-category {
+        padding: 18px 14px;
+    }
+
+    .menu-category h2 {
+        font-size: 22px;
+    }
+
+    .dish {
+        gap: 10px;
+    }
+
+    .dish img {
+        width: 85px;
+        height: 80px;
+    }
+
+    .dish-title h3 {
+        font-size: 13px;
+    }
+
+    .price {
+        font-size: 13px;
+    }
+
+    .dish-info p {
+        font-size: 10px;
+    }
+}
